@@ -1,0 +1,4 @@
+[flase8]
+max-line-length = 80
+extend-ignore = E203, W503
+exclude = .git, __pychache__, docs
